@@ -1,0 +1,12 @@
+id;descricao;valor;tipo;categoria;data
+1;uber;35,40;DESPESA;Transporte;2026-06-24
+2;Uber;48,99;DESPESA;Transporte;2026-06-24
+3;uber;26,50;DESPESA;Transporte;2026-06-24
+4;Facebook;23,48;DESPESA;Outros;2026-06-24
+5;uber barbeiro;13,90;DESPESA;Transporte;2026-06-23
+6;uber casa barbeiro;12,60;DESPESA;Transporte;2026-06-23
+7;cartão;500,00;RECEITA;Salário;2026-06-20
+8;Facebook;12,77;DESPESA;Outros;2026-06-25
+9;uber ida barber;15,10;DESPESA;Transporte;2026-06-25
+10;uber volta barber;16,00;DESPESA;Transporte;2026-06-25
+11;facebook;34,00;DESPESA;Outros;2026-06-25
